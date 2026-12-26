@@ -12,11 +12,33 @@ Benha University · Faculty of Engineering · Department of Mechatronics Enginee
 
 <sub>Click the picture for the full-resolution version.</sub>
 
-**[Download Application.exe](Application/Application.exe)** · **[Final project video](14_Videos/Final_Project/01_Final_Project.mp4)** · **[Technical report](12_Report/Technical_Report/Technical_Report.pdf)** · **[IEEE paper](12_Report/IEEE_Paper/IEEE_Paper.pdf)** · **[Presentation](13_Presentation)** · **[LinkedIn](https://www.linkedin.com/in/ahmedhallawa82)**
+<a href="Application/Application.exe?raw=true"><img src="Images/11_Application/download_windows.png" alt="Download Application.exe for Windows (90 MB, no installation)" width="360"></a>
+
+<sub>Windows 10 or 11, 64 bit. One file: download it and double-click. <a href="#download-and-run-the-application">How to run it</a></sub>
+
+**[Final project video](14_Videos/Final_Project/01_Final_Project.mp4)** · **[Technical report](12_Report/Technical_Report/Technical_Report.pdf)** · **[IEEE paper](12_Report/IEEE_Paper/IEEE_Paper.pdf)** · **[Presentation](13_Presentation)** · **[LinkedIn](https://www.linkedin.com/in/ahmedhallawa82)**
 
 </div>
 
 ---
+
+## Download and run the application
+
+1. **Download:** press **Download for Windows** above, or open [`Application`](Application) and use the download button of `Application.exe` (90 MB). No account is needed.
+2. **Open it:** double-click `Application.exe`. Nothing is installed, and no internet is needed. The first start takes 10 to 30 seconds, because the program unpacks itself.
+3. **Windows warning:** the file is not digitally signed. If Windows shows *"Windows protected your PC"*, press **More info**, then **Run anyway**. Do this only for the file downloaded from this repository.
+4. **Without any hardware:** press **Demo** on the card of a device to watch it run, or **Start** to control it yourself.
+5. **With a board:** plug in the USB cable. The program finds the board, installs its code if needed and starts. The sign at the top shows **Connected** or **Disconnected**.
+6. **Save the results:** press **Export**. PDF, Excel, CSV and image files are written to the folder `Exports` beside the program.
+
+| Key | Action | Key | Action |
+|---|---|---|---|
+| F5 | Start | F11 | Presentation mode |
+| F6 | Pause | Esc | E-STOP |
+| F7 | Demo | Ctrl+P | PDF report |
+| F8 | Stop | | |
+
+The program is a simulation and teaching tool, **not a medical device**. The boards were tested with emulators only. The [application guide](Documentation_MD/APPLICATION_GUIDE.md) describes every page.
 
 ## Features
 
@@ -100,6 +122,8 @@ After **Stop**, export from the panel *Export*, the page *Runs* or with `Ctrl+P`
 | `Run_Report.png` | One picture of the run |
 
 ## Contents
+
+[Download and run the application](#download-and-run-the-application)
 
 1. [The idea in one picture](#1-the-idea-in-one-picture)
 2. [The problem and the two cases](#2-the-problem-and-the-two-cases)
@@ -790,7 +814,7 @@ The full documentation is in the [technical report](12_Report/Technical_Report/T
 
 ## 20. Getting started
 
-**Windows, without installation:** open [`Application`](Application), download `Application.exe` (83 MB) and double-click it.
+**Windows, without installation:** open [`Application`](Application), download `Application.exe` (90 MB) and double-click it ([steps](#download-and-run-the-application)).
 
 **From the source** (Windows, Linux or macOS, Python 3.10 or newer):
 

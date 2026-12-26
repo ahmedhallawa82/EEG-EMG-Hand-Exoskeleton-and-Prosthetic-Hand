@@ -4,7 +4,7 @@
 
 ## Start
 
-1. Open the folder [`Application`](../Application) and double-click **`Application.exe`** (Windows, 64 bit, 83 MB).
+1. Open the folder [`Application`](../Application) and double-click **`Application.exe`** (Windows, 64 bit, 90 MB).
 2. The first start takes 10 to 30 seconds, because the program unpacks itself.
 3. If Windows shows *Windows protected your PC*, click **More info**, then **Run anyway**. The file is not digitally signed.
 
