@@ -2487,7 +2487,11 @@ class MainWindow(QMainWindow):
         lay.addLayout(left, 5)
         right = QVBoxLayout()
         self.side = QTabWidget()
-        self.side.addTab(self._hand_tab(), T("tab_set"))
+        sc = QScrollArea()                                       # a low window scrolls the settings instead of squeezing the buttons
+        sc.setWidgetResizable(True)
+        sc.setFrameShape(QFrame.NoFrame)
+        sc.setWidget(self._hand_tab())
+        self.side.addTab(sc, T("tab_set"))
         g = QWidget()
         gl = QVBoxLayout(g)
         gl.setContentsMargins(12, 8, 12, 10)
@@ -3742,7 +3746,7 @@ def main() -> None:
     app.setStyle("Fusion")
     apply_theme(app)
     w = MainWindow()
-    w.show()
+    w.showMaximized()                                      # fits every screen, the task bar stays visible
     if "--self-test" in sys.argv[1:]:                   # used after the .exe was built: Application.exe --self-test FOLDER
         rest = sys.argv[sys.argv.index("--self-test") + 1:]
         code = self_test(app, w, Path(rest[0] if rest else "self_test"))
