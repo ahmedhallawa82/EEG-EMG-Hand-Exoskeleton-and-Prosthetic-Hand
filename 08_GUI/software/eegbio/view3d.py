@@ -85,7 +85,7 @@ class Hand3D:
         R = self.R.astype(np.float32)
         P = (V - self.center.astype(np.float32)) @ R.T
         n = N @ R.T
-        scale = 0.5 * min(width * 1.2, height * 1.15) / self.half * self.zoom
+        scale = 0.5 * min(width * 1.0, height * 1.15) / self.half * self.zoom
         sx = P[:, 0] * scale + width / 2 + self.pan[0]
         sy = P[:, 1] * scale + height / 2 - self.pan[1]
 

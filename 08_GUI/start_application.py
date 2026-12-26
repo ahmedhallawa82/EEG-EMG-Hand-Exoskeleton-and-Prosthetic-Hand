@@ -1508,8 +1508,8 @@ class MainWindow(QMainWindow):
         super().__init__()
         self.setWindowTitle(project_title())
         self.setWindowIcon(QIcon(str(HERE / "icons" / "app_icon.png")))
-        self.resize(1480, 900)
-        self.setMinimumSize(1100, 700)
+        self.resize(1500, 830)
+        self.setMinimumSize(1400, 780)
         self.case = 1
         self.eng = Engine(1)
         self.rec = None
@@ -2230,7 +2230,7 @@ class MainWindow(QMainWindow):
         (self.lQ,) = self.axQ.plot([], [], color="#0d9488", label=L("closure"))
         self.hq = self.axQ.axhline(100.0, color="gray", ls=":", lw=.8)
         note = dict(fontsize=7, ha="right", va="bottom", color=th["muted"])
-        self.axQ.text(0.995, 101, L("100 % = object touched"), transform=self.axQ.get_yaxis_transform(), **note)
+        self.axQ.text(0.995, 96, L("100 % = object touched"), transform=self.axQ.get_yaxis_transform(), **{**note, "va": "top"})
         (self.lF,) = self.axF.plot([], [], color="#0d9488")
         self.hf = self.axF.axhline(7.0, color="#dc2626", ls=":", lw=.8)
         self.tf = self.axF.text(0.995, 7.0, L("force limit = 100 % pressure"), transform=self.axF.get_yaxis_transform(), **note)
@@ -3712,7 +3712,28 @@ def self_test(app, w, out: Path) -> int:
     return code
 
 
+def fit_scale(width: int, height: int) -> float:
+    """Scale of the interface for a screen of width x height pixels. The pages are laid out for 1536 x 864; a smaller screen (or a
+    Windows display scale of 125 % or 150 %) gets the same layout reduced or enlarged as a whole, so that no text is cut off."""
+    return round(max(0.7, min(width / 1536, height / 864, 2.5)), 3)
+
+
+def _fit_to_screen() -> None:
+    if sys.platform != "win32" or "QT_SCALE_FACTOR" in os.environ:
+        return
+    import ctypes
+    user32 = ctypes.windll.user32
+    user32.SetProcessDPIAware()
+    os.environ["QT_FONT_DPI"] = "96"                       # the scale below is the only scaling, fonts included
+    os.environ["QT_SCALE_FACTOR"] = str(fit_scale(user32.GetSystemMetrics(0), user32.GetSystemMetrics(1)))
+
+
 def main() -> None:
+    _fit_to_screen()
+    if "QT_SCALE_FACTOR" in os.environ:                    # needed for a scale that is not a whole number
+        QApplication.setAttribute(Qt.AA_EnableHighDpiScaling)
+        if hasattr(QApplication, "setHighDpiScaleFactorRoundingPolicy"):
+            QApplication.setHighDpiScaleFactorRoundingPolicy(Qt.HighDpiScaleFactorRoundingPolicy.PassThrough)
     if hasattr(Qt, "AA_UseHighDpiPixmaps"):
         QApplication.setAttribute(Qt.AA_UseHighDpiPixmaps)
     app = QApplication(sys.argv)
