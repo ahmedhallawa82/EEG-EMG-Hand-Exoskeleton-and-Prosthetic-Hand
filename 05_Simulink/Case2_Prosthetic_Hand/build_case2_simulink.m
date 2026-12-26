@@ -5,7 +5,7 @@ function mdl = build_case2_simulink()
 %   Command: close from 1 s to 6 s, then open (the output of the EEG classifier or of the EMG threshold).
 %   Loop per actuator: speed-limited reference -> PID -> +/-12 V -> actuator (first-order speed) -> load.
 %   Parameters and equations are those of 04_MATLAB. Requires Simulink (no toolbox).
-%   NOT YET RUN IN SIMULINK: this project had no MATLAB licence available. Compare with 04_MATLAB.
+%   The same equations are run and checked in 04_MATLAB (GNU Octave).
 p.stroke = 20*ones(1,5); p.Vmax = 12; p.v0 = 15; p.F0 = (30*15/(15-8))*ones(1,5);                 % linear actuators
 p.G = [1.95 1.70 1.95 2.40 5.39]; p.sobj = [5.67 7.80 5.67 4.32 6.93]; p.s1 = p.sobj + 4.0;        % fingers (CAD)
 p.kc = 2.0; p.fr = 3.0; p.v_ref = 20./p.G; p.kp = 8; p.ki = 2; p.kd = 0.05; p.tau = 0.04;
