@@ -6,6 +6,7 @@
 |---|---|
 | [APPLICATION_GUIDE.md](APPLICATION_GUIDE.md) | Start, use, share and rebuild `Application.exe` |
 | [RISK_MANAGEMENT.md](RISK_MANAGEMENT.md) | Hazards, controls, safety tests, US and European requirements |
+| [NABD_GUIDE.md](NABD_GUIDE.md) | The assistant inside the program: idea, screenshots, what to say, how it works |
 | [BOARDS_GUIDE.md](BOARDS_GUIDE.md) | Connect an ESP32 or Arduino board, install a program, change it, messages |
 | [CASES_MAP.md](CASES_MAP.md) | Which folder belongs to Case 1, to Case 2 or to both |
 | [MATHEMATICAL_MODEL.md](MATHEMATICAL_MODEL.md) | All equations with symbols and numbers |
@@ -16,8 +17,8 @@
 
 | PDF | Content |
 |---|---|
-| [Technical Report](../12_Report/Technical_Report/Technical_Report.pdf) | Complete report, 95 pages |
-| [IEEE Paper](../12_Report/IEEE_Paper/IEEE_Paper.pdf) | Short paper in the IEEE format, 7 pages |
+| [Technical Report](../12_Report/Technical_Report/Technical_Report.pdf) | Complete report, 112 pages |
+| [IEEE Paper](../12_Report/IEEE_Paper/IEEE_Paper.pdf) | Short paper in the IEEE format, 8 pages |
 | [Boards Guide](../01_Hardware/Arduino_Boards/PDF/Boards_Guide.pdf) | Boards with wiring drawings |
 | [ESP32 board](../01_Hardware/ESP32_Universal_Board/PDF/ESP32_Universal_Board.pdf) | Circuit drawings of the board for both cases |
 | [Test pictures](../02_Real_Test_Pictures/Test_Pictures_Guide.pdf) | What every photo shows and when it was taken |

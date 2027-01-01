@@ -100,6 +100,7 @@ INTENTS = {
 # boards are found by their names
 BOARD_WORDS = (("esp32s3", r"s\s*3"), ("esp32s2", r"s\s*2"), ("esp32c3", r"c\s*3"), ("esp8266", r"8266|nodemcu|node mcu|wemos|d1 mini"), ("esp32", r"esp|اي اس بي|ايه اس بي"), ("nano", r"nano|نانو"),
                ("mega", r"mega|ميجا"), ("leonardo", r"leonardo|micro\b|ليوناردو|مايكرو$"), ("uno", r"\buno|اونو|^(معايا |عندي )?(arduino|اردوينو)$"), ("pico2", r"pico\s*2|بيكو\s*2"), ("pico", r"pico|raspberry|بيكو|راسبيري"))
+NO_WORDS = r"\b(no|not|without|dont|don t|nothing)\b|من غير|مفيش|معنديش|ماعنديش|مش|بدون"
 BUTTONS = {
     "case1": ("Case 1: exoskeleton", "الحالة الأولى: هيكل خارجي"), "case2": ("Case 2: prosthetic hand", "الحالة التانية: يد صناعية"), "no_board": ("Without a board", "من غير بوردة"), "more_boards": ("More boards", "بوردات تانية"),
     "start": ("Start", "ابدأ"), "stop": ("Stop", "وقف"), "pause": ("Pause", "إيقاف مؤقت"), "resume": ("Resume", "كمل"), "reset": ("Reset", "من الأول"), "demo": ("Demo", "عرض"), "estop": ("E-STOP", "طوارئ"),
@@ -153,7 +154,8 @@ class Assistant:
         p /= p.sum()
         k = int(p.argmax())
         name, sure = self.names[k], float(p[k])
-        if len(t.split()) <= 4 and not (name in ("how_board", "not_found", "more_boards", "boards") and sure > .5) or sure < .3:
+        if len(t.split()) <= 4 and not (name in ("how_board", "not_found", "more_boards", "boards") and sure > .5) or sure < .3 \
+                or name == "no_board" and not re.search(NO_WORDS, t):     # "I have an Arduino Uno" names a board
             for board, pattern in BOARD_WORDS:
                 if re.search(pattern, t) and not (board in ("esp32s3", "esp32s2", "esp32c3") and not re.search(r"esp|اس بي|^[sc]\s*\d$", t)):
                     return board, 1.0, None

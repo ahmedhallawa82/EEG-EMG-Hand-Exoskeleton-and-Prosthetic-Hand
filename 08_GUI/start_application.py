@@ -2466,7 +2466,7 @@ class MainWindow(QMainWindow):
         self.tab_board.horizontalHeader().setSectionResizeMode(QHeaderView.Stretch)
         left.addWidget(self.tab_board, 1)
         self.tab_sup = QTableWidget(len(BOARDS), 4)                  # shown while no board with motors is connected
-        self.tab_sup.setHorizontalHeaderLabels([T("b_sup"), *(CASE_NAMES[c][SET["lang"]].split(" (")[0] for c in (1, 2)), T("s_how")])
+        self.tab_sup.setHorizontalHeaderLabels([T("b_sup"), *(CASE_NAMES[c][SET["lang"]].split(" (")[0].replace(" ", "\n", 1) for c in (1, 2)), T("s_how")])
         self.tab_sup.verticalHeader().setVisible(False)
         self.tab_sup.verticalHeader().setDefaultSectionSize(26)
         self.tab_sup.setEditTriggers(QTableWidget.NoEditTriggers)

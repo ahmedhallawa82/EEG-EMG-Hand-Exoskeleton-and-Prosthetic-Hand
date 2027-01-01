@@ -40,6 +40,21 @@ Benha University · Faculty of Engineering · Department of Mechatronics Enginee
 
 The program is a simulation and teaching tool, **not a medical device**. The boards were tested with emulators only. The [application guide](Documentation_MD/APPLICATION_GUIDE.md) describes every page.
 
+## The idea of the program
+
+One Windows program puts the whole project in the user's hands, without writing any code:
+
+| Step | What happens |
+|---|---|
+| 1. Choose | A device (hand exoskeleton or prosthetic hand) and a signal (EEG, EMG or both) |
+| 2. Connect | Plug in a board on USB, or use no board and press **Demo** |
+| 3. Decide | The signal is turned into *close*, *hold* or *open* |
+| 4. Protect | A safety supervisor checks every command: force limit, watchdog, E-STOP |
+| 5. Move | The 3D hand (and the motors, once calibrated) follow, with the force on every finger |
+| 6. Record | PDF, Excel, CSV and image report of the run |
+
+The assistant [**Nabd**](#nabd-the-assistant) guides these steps in a conversation.
+
 ## Features
 
 | | |
@@ -91,7 +106,17 @@ One sensor on your forearm (or the EEG electrodes on your head), one board on US
 
 ### Nabd, the assistant
 
-*Nabd* is Arabic for *pulse*. The button with the pulse line is on every page. Nabd leads a new user from the case to the board, obeys short commands (`faster`, `slower`, `stop`, `demo`, `export all`) and answers questions about the project, in Arabic or English. It only says texts written for this project: when it does not understand, it says so and shows buttons.
+*Nabd* is Arabic for *pulse*. It is the part of the program that you talk to, in Arabic or English, without internet.
+
+**The idea:** a new user does not need to learn the program first. Nabd asks which device, then which board, then starts. It also carries out short commands (`faster`, `stop`, `demo`, `export all`) and answers questions about the project. It only says texts written for this project: when it does not understand, it says so and shows buttons.
+
+`sentence → groups of letters → softmax regression (47 topics) → command in the program → fixed answer + next buttons`
+
+<p align="center"><img src="Images/11_Application/32_Nabd_Demo.png" alt="'open case two' and 'demo': Nabd opens the prosthetic hand and starts the demonstration." width="49%"> <img src="Images/11_Application/31_Nabd_Board.png" alt="'I have an Arduino Uno': Nabd selects the board and waits for the cable." width="49%"><br><sub>Left: <i>open case two</i>, <i>demo</i>. Right: <i>I have an Arduino Uno</i>.</sub></p>
+
+<p align="center"><img src="Images/11_Application/34_Nabd_How.png" alt="Nabd explains the program." width="32%"> <img src="Images/11_Application/36_Nabd_Says_Unknown.png" alt="Nabd says that it does not know." width="32%"> <img src="Images/11_Application/37_Nabd_Arabic.png" alt="Nabd in Arabic." width="32%"><br><sub>It explains, it says when it does not know, and it speaks Arabic.</sub></p>
+
+**Full guide with every screenshot, all the things you can say and how it was trained: [NABD_GUIDE.md](Documentation_MD/NABD_GUIDE.md).**
 
 ### One family of icons
 
@@ -819,7 +844,7 @@ The full documentation is in the [technical report](12_Report/Technical_Report/T
 **From the source** (Windows, Linux or macOS, Python 3.10 or newer):
 
 ```bash
-git clone https://github.com/pikachu8240/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand.git
+git clone https://github.com/ahmedhallawa82/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand.git
 cd EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand
 pip install -r 08_GUI/software/requirements.txt
 python 08_GUI/start_application.py
