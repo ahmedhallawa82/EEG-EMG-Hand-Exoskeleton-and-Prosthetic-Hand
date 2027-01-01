@@ -1,6 +1,6 @@
 # Mathematical model
 
-This page collects the equations behind the project. They are implemented in Python ([`08_GUI/software/eegbio`](../08_GUI/software/eegbio)), in MATLAB ([`04_MATLAB`](../04_MATLAB)) and in the programs of the boards ([`Codes`](../Codes)). Python and MATLAB give the same results within 0.1 s and 0.1 N. The equations of the [technical report](../12_Report/Technical_Report/Technical_Report.pdf) are the same and are explained there with worked examples. Back to the [README](../README.md).
+This page collects the equations behind the project. They are implemented in Python ([`08_GUI/software/eegbio`](../08_GUI/software/eegbio)), in MATLAB ([`04_MATLAB`](../04_MATLAB)) and in the programs of the boards ([`Codes`](../Codes)). Python and MATLAB give the same results within 0.1 s and 0.1 N. The equations of the [technical report](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/12_Report/Technical_Report/Technical_Report.pdf) are the same and are explained there with worked examples. Back to the [README](../README.md).
 
 ## 1. EEG: from the signal to a state
 

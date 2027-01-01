@@ -17,11 +17,11 @@
 
 | PDF | Content |
 |---|---|
-| [Technical Report](../12_Report/Technical_Report/Technical_Report.pdf) | Complete report, 112 pages |
-| [IEEE Paper](../12_Report/IEEE_Paper/IEEE_Paper.pdf) | Short paper in the IEEE format, 8 pages |
-| [Boards Guide](../01_Hardware/Arduino_Boards/PDF/Boards_Guide.pdf) | Boards with wiring drawings |
-| [ESP32 board](../01_Hardware/ESP32_Universal_Board/PDF/ESP32_Universal_Board.pdf) | Circuit drawings of the board for both cases |
-| [Test pictures](../02_Real_Test_Pictures/Test_Pictures_Guide.pdf) | What every photo shows and when it was taken |
-| [All results](../11_Results/All_Results.pdf) | Every result figure with an explanation |
-| Simulation, [Case 1](../10_Mechatronics_Simulation/Case1_Hand_Exoskeleton/Case1_Simulation_Explained.pdf) and [Case 2](../10_Mechatronics_Simulation/Case2_Prosthetic_Hand/Case2_Simulation_Explained.pdf) | How the closed-loop runs and the safety checks were made |
-| OpenSim, Case 1 [EEG](../06_OpenSim/Case1_Hand_Exoskeleton/EEG/Case1_EEG_OpenSim_Documentation.pdf), [EMG](../06_OpenSim/Case1_Hand_Exoskeleton/EMG/Case1_EMG_OpenSim_Documentation.pdf); Case 2 [EEG](../06_OpenSim/Case2_Prosthetic_Hand/EEG/Case2_EEG_OpenSim_Documentation.pdf), [EMG](../06_OpenSim/Case2_Prosthetic_Hand/EMG/Case2_EMG_OpenSim_Documentation.pdf) | Models, steps and results |
+| [Technical Report](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/12_Report/Technical_Report/Technical_Report.pdf) | Complete report, 112 pages |
+| [IEEE Paper](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/12_Report/IEEE_Paper/IEEE_Paper.pdf) | Short paper in the IEEE format, 8 pages |
+| [Boards Guide](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/01_Hardware/Arduino_Boards/PDF/Boards_Guide.pdf) | Boards with wiring drawings |
+| [ESP32 board](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/01_Hardware/ESP32_Universal_Board/PDF/ESP32_Universal_Board.pdf) | Circuit drawings of the board for both cases |
+| [Test pictures](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/02_Real_Test_Pictures/Test_Pictures_Guide.pdf) | What every photo shows and when it was taken |
+| [All results](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/11_Results/All_Results.pdf) | Every result figure with an explanation |
+| Simulation, [Case 1](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/10_Mechatronics_Simulation/Case1_Hand_Exoskeleton/Case1_Simulation_Explained.pdf) and [Case 2](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/10_Mechatronics_Simulation/Case2_Prosthetic_Hand/Case2_Simulation_Explained.pdf) | How the closed-loop runs and the safety checks were made |
+| OpenSim, Case 1 [EEG](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/06_OpenSim/Case1_Hand_Exoskeleton/EEG/Case1_EEG_OpenSim_Documentation.pdf), [EMG](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/06_OpenSim/Case1_Hand_Exoskeleton/EMG/Case1_EMG_OpenSim_Documentation.pdf); Case 2 [EEG](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/06_OpenSim/Case2_Prosthetic_Hand/EEG/Case2_EEG_OpenSim_Documentation.pdf), [EMG](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/06_OpenSim/Case2_Prosthetic_Hand/EMG/Case2_EMG_OpenSim_Documentation.pdf) | Models, steps and results |

@@ -1,6 +1,6 @@
 # References
 
-References [1] to [68] have the same numbers as in the [technical report](../12_Report/Technical_Report/Technical_Report.pdf).
+References [1] to [68] have the same numbers as in the [technical report](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/12_Report/Technical_Report/Technical_Report.pdf).
 
 > Back to the [project README](../README.md).
 
@@ -79,7 +79,7 @@ References [1] to [68] have the same numbers as in the [technical report](../12_
 
 | File | Reference | Note |
 |---|---|---|
-| [Torad_2024_Brain_Controlled_Robotic_Arm_Using_EEG_IJISD.pdf](../references/Torad_2024_Brain_Controlled_Robotic_Arm_Using_EEG_IJISD.pdf) | M. Torad et al., “Brain-Controlled Robotic Arm System Using EEG Signal,” IJISD, vol. 5, no. 2, pp. 120-130, Aug. 2024. | Related EEG-controlled arm (12 DOF, ESP32 + Raspberry Pi). See the comparison in [`RELATED_PAPERS.md`](RELATED_PAPERS.md). |
+| [Torad_2024_Brain_Controlled_Robotic_Arm_Using_EEG_IJISD.pdf](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/references/Torad_2024_Brain_Controlled_Robotic_Arm_Using_EEG_IJISD.pdf) | M. Torad et al., “Brain-Controlled Robotic Arm System Using EEG Signal,” IJISD, vol. 5, no. 2, pp. 120-130, Aug. 2024. | Related EEG-controlled arm (12 DOF, ESP32 + Raspberry Pi). See the comparison in [`RELATED_PAPERS.md`](RELATED_PAPERS.md). |
 
 ## Commercial products mentioned in the report (related work, no citation number)
 

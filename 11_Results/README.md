@@ -2,7 +2,7 @@
 
 > Back to the [project README](../README.md).
 
-All result figures. [All_Results.pdf](All_Results.pdf) shows every figure with an explanation.
+All result figures. [All_Results.pdf](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/11_Results/All_Results.pdf) shows every figure with an explanation.
 
 | Item | What is inside |
 |---|---|
@@ -13,4 +13,4 @@ All result figures. [All_Results.pdf](All_Results.pdf) shows every figure with a
 | [`05_EMG`](05_EMG) | Simulated EMG chain and detection |
 | [`06_Case1_Exoskeleton`](06_Case1_Exoskeleton) | Mechanics and closed loop of Case 1, EEG + EMG |
 | [`07_Case2_Prosthetic_Hand`](07_Case2_Prosthetic_Hand) | Mechanics and closed loop of Case 2, EEG + EMG |
-| [`All_Results.pdf`](All_Results.pdf) | Every figure with its explanation |
+| [`All_Results.pdf`](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/11_Results/All_Results.pdf) | Every figure with its explanation |

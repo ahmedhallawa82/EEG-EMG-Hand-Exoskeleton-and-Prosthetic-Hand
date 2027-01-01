@@ -2,7 +2,7 @@
 
 > Back to the [project README](../README.md) or the [index](00_INDEX.md).
 
-The same guide with drawings: [Boards_Guide.pdf](../01_Hardware/Arduino_Boards/PDF/Boards_Guide.pdf).
+The same guide with drawings: [Boards_Guide.pdf](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/01_Hardware/Arduino_Boards/PDF/Boards_Guide.pdf).
 
 > Tested with emulators of the ESP32, Uno, Nano and Mega, **not with real boards**. Do the first test on a real board without a person and with the motor supply off.
 

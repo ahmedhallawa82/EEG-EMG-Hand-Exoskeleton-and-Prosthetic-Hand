@@ -16,7 +16,9 @@ Benha University · Faculty of Engineering · Department of Mechatronics Enginee
 
 <sub>Windows 10 or 11, 64 bit. One file: download it and double-click. <a href="#download-and-run-the-application">How to run it</a></sub>
 
-**[Final project video](14_Videos/Final_Project/01_Final_Project.mp4)** · **[Technical report](12_Report/Technical_Report/Technical_Report.pdf)** · **[IEEE paper](12_Report/IEEE_Paper/IEEE_Paper.pdf)** · **[Presentation](13_Presentation)** · **[LinkedIn](https://www.linkedin.com/in/ahmedhallawa82)**
+**[Project page: all documents and videos](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/)**
+
+**[Final project video](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Final_Project/01_Final_Project.mp4)** · **[Technical report](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/12_Report/Technical_Report/Technical_Report.pdf)** · **[IEEE paper](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/12_Report/IEEE_Paper/IEEE_Paper.pdf)** · **[Presentation](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/13_Presentation/EEG_EMG_Hand_Exoskeleton_and_Prosthetic_Hand_Presentation.pdf)** · **[LinkedIn](https://www.linkedin.com/in/ahmedhallawa82)**
 
 </div>
 
@@ -251,7 +253,7 @@ Steps 4 to 7 run on the board itself, or on the computer in the simulation.
 | Hand exoskeleton (Case 1) | Published open design of other authors; simulated here, not printed by us | CAD files and paper of HERO |
 | Prosthetic hand (Case 2) | CAD assembly plus a new socket and EMG sensor unit; simulated, not printed, no stress analysis | STEP, STL, drawings, renders |
 | MATLAB and OpenSim | MATLAB code run in GNU Octave, not in MATLAB itself; OpenSim 4.6 was run | Program files and results |
-| Application for Windows | Built and tested on Windows; the program in the videos was filmed on a Linux computer from the same source | [Self-test result](Application/self_test_result.txt), [program with voice-over](14_Videos/Application/02_Application_Walkthrough.mp4) |
+| Application for Windows | Built and tested on Windows; the program in the videos was filmed on a Linux computer from the same source | [Self-test result](Application/self_test_result.txt), [program with voice-over](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Application/02_Application_Walkthrough.mp4) |
 
 ## 5. Repository map
 
@@ -259,8 +261,8 @@ Every folder is split into Case 1 and Case 2 where the content differs. **[CASES
 
 | Folder | Contents |
 |---|---|
-| [`01_Hardware`](01_Hardware) | Proteus circuit of the EEG front end, ESP32 board, Arduino boards with the [Boards Guide](01_Hardware/Arduino_Boards/PDF/Boards_Guide.pdf) |
-| [`02_Real_Test_Pictures`](02_Real_Test_Pictures) | Photos of the real bench tests, split into `Hardware` and `Software`, with an [explanation](02_Real_Test_Pictures/Test_Pictures_Guide.pdf) |
+| [`01_Hardware`](01_Hardware) | Proteus circuit of the EEG front end, ESP32 board, Arduino boards with the [Boards Guide](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/01_Hardware/Arduino_Boards/PDF/Boards_Guide.pdf) |
+| [`02_Real_Test_Pictures`](02_Real_Test_Pictures) | Photos of the real bench tests, split into `Hardware` and `Software`, with an [explanation](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/02_Real_Test_Pictures/Test_Pictures_Guide.pdf) |
 | [`03_CAD_SolidWorks`](03_CAD_SolidWorks) | CAD of both devices and of the EMG sensor units: SolidWorks, STEP, STL, drawings (PDF and images) |
 | [`04_MATLAB`](04_MATLAB) | One program per case and signal, its code as PDF, and its results |
 | [`05_Simulink`](05_Simulink) | One script per case that builds the Simulink model, with [diagrams and explanation](05_Simulink/README.md) |
@@ -268,7 +270,7 @@ Every folder is split into Case 1 and Case 2 where the content differs. **[CASES
 | [`08_GUI`](08_GUI) | Source of the application: `icons`, `build`, `tests`, `cad_frames`, `software` |
 | [`09_Data`](09_Data) | Raw and processed EEG recordings |
 | [`10_Mechatronics_Simulation`](10_Mechatronics_Simulation) | Closed-loop runs and safety checks per case, explained in a PDF |
-| [`11_Results`](11_Results) | All result figures, and [`All_Results.pdf`](11_Results/All_Results.pdf) with an explanation under each figure |
+| [`11_Results`](11_Results) | All result figures, and [`All_Results.pdf`](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/11_Results/All_Results.pdf) with an explanation under each figure |
 | [`12_Report`](12_Report) | [`Technical_Report`](12_Report/Technical_Report) and [`IEEE_Paper`](12_Report/IEEE_Paper) (PDF and DOCX) |
 | [`13_Presentation`](13_Presentation) | Animated presentation with videos (PPTX) and its PDF |
 | [`14_Videos`](14_Videos) | Videos: final project, Case 1, Case 2, application, hardware simulation |
@@ -280,11 +282,11 @@ Every folder is split into Case 1 and Case 2 where the content differs. **[CASES
 
 | If you want to... | Start here |
 |---|---|
-| See the complete project in seven minutes | [Final project video](14_Videos/Final_Project/01_Final_Project.mp4), with English voice-over ([short version](14_Videos/Final_Project/02_Final_Project_Short.mp4)) |
-| See every page of the program | [Application walkthrough](14_Videos/Application/02_Application_Walkthrough.mp4), with English voice-over |
+| See the complete project in seven minutes | [Final project video](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Final_Project/01_Final_Project.mp4), with English voice-over ([short version](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Final_Project/02_Final_Project_Short.mp4)) |
+| See every page of the program | [Application walkthrough](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Application/02_Application_Walkthrough.mp4), with English voice-over |
 | Start the program | [`Application.exe`](Application), then the [application guide](Documentation_MD/APPLICATION_GUIDE.md) |
-| Connect a board | [Boards and programs](#7-boards-and-programs) and the [Boards Guide](01_Hardware/Arduino_Boards/PDF/Boards_Guide.pdf) |
-| Check the engineering | [Mathematical model](Documentation_MD/MATHEMATICAL_MODEL.md) and the [technical report](12_Report/Technical_Report/Technical_Report.pdf) |
+| Connect a board | [Boards and programs](#7-boards-and-programs) and the [Boards Guide](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/01_Hardware/Arduino_Boards/PDF/Boards_Guide.pdf) |
+| Check the engineering | [Mathematical model](Documentation_MD/MATHEMATICAL_MODEL.md) and the [technical report](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/12_Report/Technical_Report/Technical_Report.pdf) |
 | See the CAD | [Case 1](#12-case-1-hand-exoskeleton), [Case 2](#13-case-2-prosthetic-hand) |
 | Find the sources | [References](Documentation_MD/REFERENCES.md) |
 
@@ -385,7 +387,7 @@ Every program is one complete file with the numbers of its device at the top: st
 
 <p align="center"><img src="Images/11_Application/08_Boards.png" alt="Page Boards and the window that installs the program on a board." width="48%"> <img src="Images/11_Application/09_Install_Program.png" alt="Page Boards and the window that installs the program on a board." width="48%"><br><sub><b>Fig. 21.</b> Page Boards and the window that installs the program on a board.</sub></p>
 
-The full description with the wiring, the calibration and the messages is in the [Boards Guide (PDF)](01_Hardware/Arduino_Boards/PDF/Boards_Guide.pdf) and in [BOARDS_GUIDE.md](Documentation_MD/BOARDS_GUIDE.md).
+The full description with the wiring, the calibration and the messages is in the [Boards Guide (PDF)](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/01_Hardware/Arduino_Boards/PDF/Boards_Guide.pdf) and in [BOARDS_GUIDE.md](Documentation_MD/BOARDS_GUIDE.md).
 
 <p align="center"><img src="01_Hardware/Arduino_Boards/Images/01_Signals_Only.png" alt="Wiring for the signals only (left) and Case 1 on the Uno or the Nano (right)." width="48%"> <img src="01_Hardware/Arduino_Boards/Images/02_Uno_Nano_Case1.png" alt="Wiring for the signals only (left) and Case 1 on the Uno or the Nano (right)." width="48%"><br><sub><b>Fig. 22.</b> Wiring for the signals only (left) and Case 1 on the Uno or the Nano (right).</sub></p>
 
@@ -421,7 +423,7 @@ The recordings were made with an Arduino, which reached only 37 samples per seco
 | Cut wire | Every healthy sensor signal stays away from 0 V and 3.3 V, and the E-STOP is normally closed |
 | EEG amplifier | Two separate 9 V batteries, so no motor current flows through its ground |
 
-The complete drawings are in [`ESP32_Universal_Board.pdf`](01_Hardware/ESP32_Universal_Board/PDF/ESP32_Universal_Board.pdf), the pin table and the parts list in [`Wiring_and_Parts.xlsx`](01_Hardware/ESP32_Universal_Board/Wiring_and_Parts.xlsx).
+The complete drawings are in [`ESP32_Universal_Board.pdf`](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/01_Hardware/ESP32_Universal_Board/PDF/ESP32_Universal_Board.pdf), the pin table and the parts list in [`Wiring_and_Parts.xlsx`](01_Hardware/ESP32_Universal_Board/Wiring_and_Parts.xlsx).
 
 ## 8. Data audit and signal processing
 
@@ -662,10 +664,10 @@ There is one folder per case and signal, and **one single file per folder** that
 
 | File | What it does |
 |---|---|
-| [`Case1_Hand_Exoskeleton/EEG/case1_exoskeleton_eeg.m`](04_MATLAB/Case1_Hand_Exoskeleton/EEG/case1_exoskeleton_eeg.m) ([code as PDF](04_MATLAB/Case1_Hand_Exoskeleton/EEG/case1_exoskeleton_eeg_code.pdf)) | Reads a real EEG recording and moves the exoskeleton |
-| [`Case1_Hand_Exoskeleton/EMG/case1_exoskeleton_emg.m`](04_MATLAB/Case1_Hand_Exoskeleton/EMG/case1_exoskeleton_emg.m) ([code as PDF](04_MATLAB/Case1_Hand_Exoskeleton/EMG/case1_exoskeleton_emg_code.pdf)) | Generates the EMG, detects contractions and moves the exoskeleton |
-| [`Case2_Prosthetic_Hand/EEG/case2_hand_eeg.m`](04_MATLAB/Case2_Prosthetic_Hand/EEG/case2_hand_eeg.m) ([code as PDF](04_MATLAB/Case2_Prosthetic_Hand/EEG/case2_hand_eeg_code.pdf)) | Reads a real EEG recording and moves the prosthetic hand |
-| [`Case2_Prosthetic_Hand/EMG/case2_hand_emg.m`](04_MATLAB/Case2_Prosthetic_Hand/EMG/case2_hand_emg.m) ([code as PDF](04_MATLAB/Case2_Prosthetic_Hand/EMG/case2_hand_emg_code.pdf)) | EMG of the residual forearm and the prosthetic hand |
+| [`Case1_Hand_Exoskeleton/EEG/case1_exoskeleton_eeg.m`](04_MATLAB/Case1_Hand_Exoskeleton/EEG/case1_exoskeleton_eeg.m) ([code as PDF](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/04_MATLAB/Case1_Hand_Exoskeleton/EEG/case1_exoskeleton_eeg_code.pdf)) | Reads a real EEG recording and moves the exoskeleton |
+| [`Case1_Hand_Exoskeleton/EMG/case1_exoskeleton_emg.m`](04_MATLAB/Case1_Hand_Exoskeleton/EMG/case1_exoskeleton_emg.m) ([code as PDF](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/04_MATLAB/Case1_Hand_Exoskeleton/EMG/case1_exoskeleton_emg_code.pdf)) | Generates the EMG, detects contractions and moves the exoskeleton |
+| [`Case2_Prosthetic_Hand/EEG/case2_hand_eeg.m`](04_MATLAB/Case2_Prosthetic_Hand/EEG/case2_hand_eeg.m) ([code as PDF](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/04_MATLAB/Case2_Prosthetic_Hand/EEG/case2_hand_eeg_code.pdf)) | Reads a real EEG recording and moves the prosthetic hand |
+| [`Case2_Prosthetic_Hand/EMG/case2_hand_emg.m`](04_MATLAB/Case2_Prosthetic_Hand/EMG/case2_hand_emg.m) ([code as PDF](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/04_MATLAB/Case2_Prosthetic_Hand/EMG/case2_hand_emg_code.pdf)) | EMG of the residual forearm and the prosthetic hand |
 
 The code uses no toolboxes. It was run in **GNU Octave**, not in MATLAB itself; the results agree with the Python simulation within 0.1 s and 0.1 N.
 
@@ -728,8 +730,8 @@ The residual flexor no longer moves a joint but can still contract: 80 N at the 
 
 | Documentation | EEG | EMG |
 |---|---|---|
-| Case 1 | [PDF](06_OpenSim/Case1_Hand_Exoskeleton/EEG/Case1_EEG_OpenSim_Documentation.pdf) | [PDF](06_OpenSim/Case1_Hand_Exoskeleton/EMG/Case1_EMG_OpenSim_Documentation.pdf) |
-| Case 2 | [PDF](06_OpenSim/Case2_Prosthetic_Hand/EEG/Case2_EEG_OpenSim_Documentation.pdf) | [PDF](06_OpenSim/Case2_Prosthetic_Hand/EMG/Case2_EMG_OpenSim_Documentation.pdf) |
+| Case 1 | [PDF](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/06_OpenSim/Case1_Hand_Exoskeleton/EEG/Case1_EEG_OpenSim_Documentation.pdf) | [PDF](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/06_OpenSim/Case1_Hand_Exoskeleton/EMG/Case1_EMG_OpenSim_Documentation.pdf) |
+| Case 2 | [PDF](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/06_OpenSim/Case2_Prosthetic_Hand/EEG/Case2_EEG_OpenSim_Documentation.pdf) | [PDF](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/06_OpenSim/Case2_Prosthetic_Hand/EMG/Case2_EMG_OpenSim_Documentation.pdf) |
 
 ## 17. The application
 
@@ -783,10 +785,10 @@ Every run can be saved as a PDF report, a formatted Excel file, a CSV file and a
 
 | Run | Files |
 |---|---|
-| Case 1, EEG | [PDF](Application/Example_Outputs/Case1_EEG/Run_Report.pdf) · [Excel](Application/Example_Outputs/Case1_EEG/Run_Report.xlsx) · [CSV](Application/Example_Outputs/Case1_EEG/Run_Data.csv) · [image](Application/Example_Outputs/Case1_EEG/Run_Report.png) |
-| Case 1, EMG | [PDF](Application/Example_Outputs/Case1_EMG/Run_Report.pdf) · [Excel](Application/Example_Outputs/Case1_EMG/Run_Report.xlsx) · [CSV](Application/Example_Outputs/Case1_EMG/Run_Data.csv) · [image](Application/Example_Outputs/Case1_EMG/Run_Report.png) |
-| Case 2, EEG | [PDF](Application/Example_Outputs/Case2_EEG/Run_Report.pdf) · [Excel](Application/Example_Outputs/Case2_EEG/Run_Report.xlsx) · [CSV](Application/Example_Outputs/Case2_EEG/Run_Data.csv) · [image](Application/Example_Outputs/Case2_EEG/Run_Report.png) |
-| Case 2, EMG | [PDF](Application/Example_Outputs/Case2_EMG/Run_Report.pdf) · [Excel](Application/Example_Outputs/Case2_EMG/Run_Report.xlsx) · [CSV](Application/Example_Outputs/Case2_EMG/Run_Data.csv) · [image](Application/Example_Outputs/Case2_EMG/Run_Report.png) |
+| Case 1, EEG | [PDF](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/Application/Example_Outputs/Case1_EEG/Run_Report.pdf) · [Excel](Application/Example_Outputs/Case1_EEG/Run_Report.xlsx) · [CSV](Application/Example_Outputs/Case1_EEG/Run_Data.csv) · [image](Application/Example_Outputs/Case1_EEG/Run_Report.png) |
+| Case 1, EMG | [PDF](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/Application/Example_Outputs/Case1_EMG/Run_Report.pdf) · [Excel](Application/Example_Outputs/Case1_EMG/Run_Report.xlsx) · [CSV](Application/Example_Outputs/Case1_EMG/Run_Data.csv) · [image](Application/Example_Outputs/Case1_EMG/Run_Report.png) |
+| Case 2, EEG | [PDF](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/Application/Example_Outputs/Case2_EEG/Run_Report.pdf) · [Excel](Application/Example_Outputs/Case2_EEG/Run_Report.xlsx) · [CSV](Application/Example_Outputs/Case2_EEG/Run_Data.csv) · [image](Application/Example_Outputs/Case2_EEG/Run_Report.png) |
+| Case 2, EMG | [PDF](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/Application/Example_Outputs/Case2_EMG/Run_Report.pdf) · [Excel](Application/Example_Outputs/Case2_EMG/Run_Report.xlsx) · [CSV](Application/Example_Outputs/Case2_EMG/Run_Data.csv) · [image](Application/Example_Outputs/Case2_EMG/Run_Report.png) |
 
 <p align="center"><img src="Application/Example_Outputs/Case2_EMG/Run_Report.png" alt="Image export of a run: Case 2 with EMG (simulated)." width="760"><br><sub><b>Fig. 104.</b> Image export of a run: Case 2 with EMG (simulated).</sub></p>
 
@@ -807,19 +809,19 @@ Click a picture to open the video. The devices in the videos are simulations.
 
 | Preview | Video | Content |
 |---|---|---|
-| <a href="14_Videos/Final_Project/01_Final_Project.mp4"><img src="Images/12_Videos/01_Final_Project.jpg" width="300" alt="Final project"></a> | [Final project](14_Videos/Final_Project/01_Final_Project.mp4) | **Start here.** The complete project from the idea to the results, seven minutes, with English voice-over |
-| <a href="14_Videos/Final_Project/02_Final_Project_Short.mp4"><img src="Images/12_Videos/02_Final_Project_Short.jpg" width="300" alt="Final project, short version"></a> | [Final project, short version](14_Videos/Final_Project/02_Final_Project_Short.mp4) | The same video in about three minutes |
-| <a href="14_Videos/Application/02_Application_Walkthrough.mp4"><img src="Images/12_Videos/02_Application_Walkthrough.jpg" width="300" alt="Application, step by step"></a> | [Application, step by step](14_Videos/Application/02_Application_Walkthrough.mp4) | Every page and function of the program with English voice-over: EEG, EMG, 3D hand, emergency stop, faults, exports, settings, boards (emulated), live test on the own body (emulated sensor) |
-| <a href="14_Videos/Case1_Hand_Exoskeleton/01_Case1_EEG_Control.mp4"><img src="Images/12_Videos/01_Case1_EEG_Control.jpg" width="300" alt="Case 1, EEG"></a> | [Case 1, EEG](14_Videos/Case1_Hand_Exoskeleton/01_Case1_EEG_Control.mp4) | The exoskeleton follows a real EEG recording (simulation) |
-| <a href="14_Videos/Case1_Hand_Exoskeleton/02_Case1_EMG_Control.mp4"><img src="Images/12_Videos/02_Case1_EMG_Control.jpg" width="300" alt="Case 1, EMG"></a> | [Case 1, EMG](14_Videos/Case1_Hand_Exoskeleton/02_Case1_EMG_Control.mp4) | The exoskeleton follows simulated muscle contractions |
-| <a href="14_Videos/Case1_Hand_Exoskeleton/03_Case1_CAD_Hand_Exoskeleton.mp4"><img src="Images/12_Videos/03_Case1_CAD_Hand_Exoskeleton.jpg" width="300" alt="Case 1, CAD"></a> | [Case 1, CAD](14_Videos/Case1_Hand_Exoskeleton/03_Case1_CAD_Hand_Exoskeleton.mp4) | Glove, actuator, stroke, exploded view |
-| <a href="14_Videos/Case1_Hand_Exoskeleton/04_Case1_EMG_Sensor_Unit.mp4"><img src="Images/12_Videos/04_Case1_EMG_Sensor_Unit.jpg" width="300" alt="Case 1, EMG sensor unit"></a> | [Case 1, EMG sensor unit](14_Videos/Case1_Hand_Exoskeleton/04_Case1_EMG_Sensor_Unit.mp4) | Assembly of the sensor unit on the forearm |
-| <a href="14_Videos/Case2_Prosthetic_Hand/01_Case2_EEG_Control.mp4"><img src="Images/12_Videos/01_Case2_EEG_Control.jpg" width="300" alt="Case 2, EEG"></a> | [Case 2, EEG](14_Videos/Case2_Prosthetic_Hand/01_Case2_EEG_Control.mp4) | The prosthetic hand follows a real EEG recording (simulation) |
-| <a href="14_Videos/Case2_Prosthetic_Hand/02_Case2_EMG_Control.mp4"><img src="Images/12_Videos/02_Case2_EMG_Control.jpg" width="300" alt="Case 2, EMG"></a> | [Case 2, EMG](14_Videos/Case2_Prosthetic_Hand/02_Case2_EMG_Control.mp4) | The prosthetic hand follows simulated muscle contractions |
-| <a href="14_Videos/Case2_Prosthetic_Hand/03_Case2_CAD_Prosthetic_Hand.mp4"><img src="Images/12_Videos/03_Case2_CAD_Prosthetic_Hand.jpg" width="300" alt="Case 2, CAD"></a> | [Case 2, CAD](14_Videos/Case2_Prosthetic_Hand/03_Case2_CAD_Prosthetic_Hand.mp4) | Turntable, mechanism, exploded view |
-| <a href="14_Videos/Case2_Prosthetic_Hand/04_Case2_EMG_Sensor_Unit.mp4"><img src="Images/12_Videos/04_Case2_EMG_Sensor_Unit.jpg" width="300" alt="Case 2, EMG sensor unit"></a> | [Case 2, EMG sensor unit](14_Videos/Case2_Prosthetic_Hand/04_Case2_EMG_Sensor_Unit.mp4) | Assembly of the sensor unit in the socket |
-| <a href="14_Videos/Application/01_Application_Screen_Recording.mp4"><img src="Images/12_Videos/01_Application_Screen_Recording.jpg" width="300" alt="Application, uncut"></a> | [Application, uncut](14_Videos/Application/01_Application_Screen_Recording.mp4) | Screen recording of the running program without voice; the board in it is an emulator |
-| <a href="14_Videos/Hardware_Simulation/01_Analog_Frontend_Simulation.mp4"><img src="Images/12_Videos/01_Analog_Frontend_Simulation.jpg" width="300" alt="EEG front end"></a> | [EEG front end](14_Videos/Hardware_Simulation/01_Analog_Frontend_Simulation.mp4) | Signals at the stages of the analog front end (simulation) |
+| <a href="https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Final_Project/01_Final_Project.mp4"><img src="Images/12_Videos/01_Final_Project.jpg" width="300" alt="Final project"></a> | [Final project](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Final_Project/01_Final_Project.mp4) | **Start here.** The complete project from the idea to the results, seven minutes, with English voice-over |
+| <a href="https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Final_Project/02_Final_Project_Short.mp4"><img src="Images/12_Videos/02_Final_Project_Short.jpg" width="300" alt="Final project, short version"></a> | [Final project, short version](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Final_Project/02_Final_Project_Short.mp4) | The same video in about three minutes |
+| <a href="https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Application/02_Application_Walkthrough.mp4"><img src="Images/12_Videos/02_Application_Walkthrough.jpg" width="300" alt="Application, step by step"></a> | [Application, step by step](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Application/02_Application_Walkthrough.mp4) | Every page and function of the program with English voice-over: EEG, EMG, 3D hand, emergency stop, faults, exports, settings, boards (emulated), live test on the own body (emulated sensor) |
+| <a href="https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Case1_Hand_Exoskeleton/01_Case1_EEG_Control.mp4"><img src="Images/12_Videos/01_Case1_EEG_Control.jpg" width="300" alt="Case 1, EEG"></a> | [Case 1, EEG](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Case1_Hand_Exoskeleton/01_Case1_EEG_Control.mp4) | The exoskeleton follows a real EEG recording (simulation) |
+| <a href="https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Case1_Hand_Exoskeleton/02_Case1_EMG_Control.mp4"><img src="Images/12_Videos/02_Case1_EMG_Control.jpg" width="300" alt="Case 1, EMG"></a> | [Case 1, EMG](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Case1_Hand_Exoskeleton/02_Case1_EMG_Control.mp4) | The exoskeleton follows simulated muscle contractions |
+| <a href="https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Case1_Hand_Exoskeleton/03_Case1_CAD_Hand_Exoskeleton.mp4"><img src="Images/12_Videos/03_Case1_CAD_Hand_Exoskeleton.jpg" width="300" alt="Case 1, CAD"></a> | [Case 1, CAD](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Case1_Hand_Exoskeleton/03_Case1_CAD_Hand_Exoskeleton.mp4) | Glove, actuator, stroke, exploded view |
+| <a href="https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Case1_Hand_Exoskeleton/04_Case1_EMG_Sensor_Unit.mp4"><img src="Images/12_Videos/04_Case1_EMG_Sensor_Unit.jpg" width="300" alt="Case 1, EMG sensor unit"></a> | [Case 1, EMG sensor unit](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Case1_Hand_Exoskeleton/04_Case1_EMG_Sensor_Unit.mp4) | Assembly of the sensor unit on the forearm |
+| <a href="https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Case2_Prosthetic_Hand/01_Case2_EEG_Control.mp4"><img src="Images/12_Videos/01_Case2_EEG_Control.jpg" width="300" alt="Case 2, EEG"></a> | [Case 2, EEG](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Case2_Prosthetic_Hand/01_Case2_EEG_Control.mp4) | The prosthetic hand follows a real EEG recording (simulation) |
+| <a href="https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Case2_Prosthetic_Hand/02_Case2_EMG_Control.mp4"><img src="Images/12_Videos/02_Case2_EMG_Control.jpg" width="300" alt="Case 2, EMG"></a> | [Case 2, EMG](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Case2_Prosthetic_Hand/02_Case2_EMG_Control.mp4) | The prosthetic hand follows simulated muscle contractions |
+| <a href="https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Case2_Prosthetic_Hand/03_Case2_CAD_Prosthetic_Hand.mp4"><img src="Images/12_Videos/03_Case2_CAD_Prosthetic_Hand.jpg" width="300" alt="Case 2, CAD"></a> | [Case 2, CAD](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Case2_Prosthetic_Hand/03_Case2_CAD_Prosthetic_Hand.mp4) | Turntable, mechanism, exploded view |
+| <a href="https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Case2_Prosthetic_Hand/04_Case2_EMG_Sensor_Unit.mp4"><img src="Images/12_Videos/04_Case2_EMG_Sensor_Unit.jpg" width="300" alt="Case 2, EMG sensor unit"></a> | [Case 2, EMG sensor unit](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Case2_Prosthetic_Hand/04_Case2_EMG_Sensor_Unit.mp4) | Assembly of the sensor unit in the socket |
+| <a href="https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Application/01_Application_Screen_Recording.mp4"><img src="Images/12_Videos/01_Application_Screen_Recording.jpg" width="300" alt="Application, uncut"></a> | [Application, uncut](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Application/01_Application_Screen_Recording.mp4) | Screen recording of the running program without voice; the board in it is an emulator |
+| <a href="https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Hardware_Simulation/01_Analog_Frontend_Simulation.mp4"><img src="Images/12_Videos/01_Analog_Frontend_Simulation.jpg" width="300" alt="EEG front end"></a> | [EEG front end](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/14_Videos/Hardware_Simulation/01_Analog_Frontend_Simulation.mp4) | Signals at the stages of the analog front end (simulation) |
 
 ## 19. Key results
 
@@ -835,7 +837,7 @@ Click a picture to open the video. The devices in the videos are simulations.
 | Safety checks passed | 22 of 22 | 22 of 22 |
 | OpenSim | Muscle gives 34 % and the exoskeleton 66 % of the grip | Elbow torque 2.29 N·m against 2.91 N·m for the natural arm |
 
-The full documentation is in the [technical report](12_Report/Technical_Report/Technical_Report.pdf) and, in short form, in the [IEEE-format paper](12_Report/IEEE_Paper/IEEE_Paper.pdf).
+The full documentation is in the [technical report](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/12_Report/Technical_Report/Technical_Report.pdf) and, in short form, in the [IEEE-format paper](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/12_Report/IEEE_Paper/IEEE_Paper.pdf).
 
 ## 20. Getting started
 
@@ -888,7 +890,7 @@ Yes, parts of it do. EEG-controlled robotic hands and EEG-driven rehabilitation 
 | Low-cost build | [Cutipa-Puma et al., HardwareX 2023](https://doi.org/10.1016/j.ohx.2023.e00439) [[36]](Documentation_MD/REFERENCES.md#ref-36) | Low-cost transradial hand prosthesis controlled by EEG signals, with an apparent haptic sense | Same idea as our Case 2, and a built hand. Our work adds EMG, a supervisor, force control and a muscle analysis, but only in simulation |
 | Low-cost build | [BIONIX, arXiv 2025](https://arxiv.org/abs/2512.16929) [[37]](Documentation_MD/REFERENCES.md#ref-37) | NeuroSky headset (blink detection) opens or closes the fingers; an EMG channel moves the elbow; about USD 240 in parts | Uses each signal for a different movement; we combine both signals for the same grasp |
 | Student model | [Ruşanu et al., IEEE EHB 2019](https://doi.org/10.1109/EHB47216.2019.8970050) [[38]](Documentation_MD/REFERENCES.md#ref-38) | Voluntary eye blinks from a NeuroSky Mindwave Mobile headset move four fingers of a robotic hand (Arduino Uno, LabVIEW) | Closest in spirit to a course project. It uses blink artefacts; we use the spectral state of the EEG |
-| Low-cost build | [Torad et al., IJISD 2024](references/Torad_2024_Brain_Controlled_Robotic_Arm_Using_EEG_IJISD.pdf) | Brain-controlled robotic arm using EEG (kept in this repository as additional reading) | See the [comparison](Documentation_MD/RELATED_PAPERS.md) |
+| Low-cost build | [Torad et al., IJISD 2024](https://ahmedhallawa82.github.io/EEG-EMG-Hand-Exoskeleton-and-Prosthetic-Hand/references/Torad_2024_Brain_Controlled_Robotic_Arm_Using_EEG_IJISD.pdf) | Brain-controlled robotic arm using EEG (kept in this repository as additional reading) | See the [comparison](Documentation_MD/RELATED_PAPERS.md) |
 | Clinical trial | [Frolov et al., Front. Neurosci. 2017](https://doi.org/10.3389/fnins.2017.00400) [[39]](Documentation_MD/REFERENCES.md#ref-39) | Randomised multicentre trial, 74 stroke patients, motor-imagery BCI with a hand exoskeleton, 10 sessions; the BCI group improved the ARAT grasp score | Evidence that EEG-driven hand devices can help after stroke. Our system is not clinically tested |
 | Clinical pilot | [Bundy et al., Stroke 2017](https://doi.org/10.1161/STROKEAHA.116.016304) [[40]](Documentation_MD/REFERENCES.md#ref-40) | 10 chronic stroke patients used a contralesional BCI exoskeleton at home for 12 weeks; mean gain of 6.2 ARAT points | Same remark |
 | Product | [Neurolutions IpsiHand, FDA De Novo DEN200046](https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN200046.pdf) [[35]](Documentation_MD/REFERENCES.md#ref-35) | EEG-driven upper-extremity powered exerciser, cleared on 23 April 2021 | Shows the regulatory path of such a device and its multi-electrode approach |
